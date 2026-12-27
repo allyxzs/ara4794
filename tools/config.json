@@ -1,0 +1,33 @@
+{
+ "n": 4794,
+ "name": "Dramatic Reading Curator",
+ "function": "dramatic reading curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#70d6ff",
+ "layout": "apron",
+ "port": 47940,
+ "defaults": [
+  66.0,
+  16.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  49.5,
+  5.5,
+  34.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (readings)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 34 q-16 -10 -34 -6 v58 q18 -4 34 6 q16 -10 34 -6 V28 q-18 -4 -34 6 Z M60 34 v58\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
